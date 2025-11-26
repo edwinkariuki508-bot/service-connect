@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Dashboard | Service Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <h2>Welcome, Provider!</h2>
+      <button class="logout-btn" onclick="window.location.href='provider-login.html'">Logout</button>
+    </header>
+
+    <div class="options">
+      <div class="card" onclick="window.location.href='post-service.html'">
+        <h3>Post a Service</h3>
+        <p>Offer your service to clients nearby.</p>
+      </div>
+
+      <div class="card" onclick="window.location.href='post-goods.html'">
+        <h3>Sell Goods</h3>
+        <p>List your products and start selling today.</p>
+      </div>
+
+      <div class="card" onclick="window.location.href='requests.html'">
+        <h3>View Client Requests</h3>
+        <p>See what clients are looking for and respond.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js"></script>
+
+<!-- Your script -->
+<script src="script.js" defer></script>
+
+</body>
+</html>

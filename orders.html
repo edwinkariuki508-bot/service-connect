@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | Service Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h2>My Orders</h2>
+      <button class="back-btn" onclick="window.location.href='client-dashboard.html'">⬅ Back</button>
+    </header>
+
+    <div class="items">
+      <div class="item-card">
+        <h3>Plumbing Service</h3>
+        <p>Status: <strong>Pending</strong></p>
+        <p>Provider: John the Plumber</p>
+        <p>Date: 2 Nov 2025</p>
+        <button>View Details</button>
+      </div>
+
+      <div class="item-card">
+        <h3>Laptop Purchase</h3>
+        <p>Status: <strong>Delivered</strong></p>
+        <p>Seller: TechZone Ltd</p>
+        <p>Date: 28 Oct 2025</p>
+        <button>Rate Seller</button>
+      </div>
+
+      <div class="item-card">
+        <h3>Cleaning Service</h3>
+        <p>Status: <strong>In Progress</strong></p>
+        <p>Provider: Sparkle Cleaners</p>
+        <p>Date: 1 Nov 2025</p>
+        <button>Contact Provider</button>
+      </div>
+    </div>
+  </div>
+  <!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js"></script>
+
+<!-- Your script -->
+<script src="script.js" defer></script>
+
+</body>
+</html>

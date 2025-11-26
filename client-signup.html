@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Signup | ServiceConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="signup-page">
+    <h2>Create Client Account</h2>
+    <form id="clientSignupForm">
+      <input type="text" id="clientName" placeholder="Full Name" required>
+      <input type="email" id="clientEmail" placeholder="Email Address" required>
+      <input type="password" id="clientPassword" placeholder="Password" required>
+<p id="clientPasswordStrength" class="strength-text"></p>
+
+      <button type="submit">Sign Up</button>
+    </form>
+    <p id="clientSignupError" style="color:red;"></p>
+    <p>Already have an account? <a href="client-login.html">Login here</a></p>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js"></script>
+
+  <!-- Your script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
